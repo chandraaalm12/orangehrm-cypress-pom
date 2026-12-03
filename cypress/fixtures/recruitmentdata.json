@@ -1,0 +1,6 @@
+{
+  "vacancyValid": { "nama": "QA Tester Anggit", "hiring": "Peter Mac Anderson" },
+  "vacancyAngka": { "nama": "12345", "hiring": "Peter Mac Anderson" },
+  "kandidatValid": { "depan": "Budi", "belakang": "Santoso", "email": "budi@test.com" },
+  "kandidatAngka": { "depan": "999", "belakang": "999", "email": "test@test.com" }
+}

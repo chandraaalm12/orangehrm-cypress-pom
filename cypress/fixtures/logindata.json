@@ -1,0 +1,6 @@
+{
+  "valid": { "username": "Admin", "password": "admin123" },
+  "usernameSalah": { "username": "FakeUser", "password": "admin123" },
+  "passwordSalah": { "username": "Admin", "password": "wrongpass" },
+  "spesial": { "username": "@#$%^&*()", "password": "admin123" }
+}
