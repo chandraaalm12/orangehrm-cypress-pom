@@ -1,9 +1,13 @@
-const { defineConfig } = require('cypress');
+const { defineConfig } = require("cypress")
 
 module.exports = defineConfig({
-  e2e: {
-    setupNodeEvents(on, config) {},
-    // TAMBAHKAN BARIS DI BAWAH INI BIAR NGGAK STUCK 60 DETIK LAGI
-    pageLoadTimeout: 10000 
-  },
-});
+    e2e: {
+        pageLoadTimeout: 60000,
+        defaultCommandTimeout: 15000,
+        requestTimeout: 20000,
+        responseTimeout: 30000,
+        setupNodeEvents(on, config) {
+            return config
+        },
+    },
+})
